@@ -1,0 +1,7 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body{@apply bg-bg text-ink font-sans antialiased}
+.btn{@apply px-5 py-2.5 rounded-lg bg-brown text-card font-medium transition hover:bg-dark disabled:opacity-40 disabled:cursor-not-allowed}
+.btn2{@apply px-4 py-2 rounded-lg border border-line bg-card text-brown text-sm transition hover:bg-bg2}
+@keyframes sk{50%{opacity:.5}} .sk{animation:sk 1.2s infinite;@apply bg-bg2 rounded}
+
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}} .fade{animation:fade .25s ease-out}
